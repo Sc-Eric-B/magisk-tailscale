@@ -1,0 +1,7 @@
+jq is copied unchanged from the user's supplied
+Magisk-Tailscaled-v2.0.0.1-ts1.98.8-mdns15-full.zip,
+entry tailscale/bin/jq-arm64. It is independent of the installed old jq.
+
+Version reported by the supplied binary: jq-master-cff5336
+SHA256: 100d88b043eb9286eb71f1a28fd3f7f92adca98f78796af82a738c930e57f87b
+Upstream project: https://github.com/jqlang/jq

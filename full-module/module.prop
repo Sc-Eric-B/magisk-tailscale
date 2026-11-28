@@ -1,0 +1,6 @@
+id=magisk-tailscaled
+name=Tailscale Integrated (Hosts + CMFA)
+version=v3.1.1+ts1.98.8
+versionCode=3001001
+author=ANASFANANI; local integration
+description=Standalone arm64 Android Tailscale. First install: reboot then authorize your own device. Boot service, live node hosts, optional CMFA sync. No app required.
